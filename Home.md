@@ -1,3 +1,3 @@
 Welcome to the hello-world wiki!
 
-this page is samle only.
+this page is <b>samle</b> only.
